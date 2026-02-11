@@ -1,4 +1,5 @@
 # GSA SmartPay® Website
+[![DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/GSA/smartpay-website)
 
 This is the website for the GSA SmartPay program. 
 
